@@ -1,0 +1,55 @@
+# Code Composer Studio Build Artifacts
+Compiled/
+Debug/
+Release/
+*.obj
+*.o
+*.out
+*.map
+*.lst
+*.pp
+*.asm
+*.d
+*.dep
+*.su
+
+# Code Composer Studio Project Files (optional - uncomment if you don't want to track these)
+# .project
+# .cproject
+# .ccsproject
+# .settings/
+
+# Code Composer Studio Launch Configurations
+.launches/
+
+# TI MSP430 Specific
+*.hex
+*.elf
+*.bin
+*.a43
+
+# Build logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Archive files (optional - uncomment if you don't want to include)
+# *.zip
+# *.tar.gz
+
